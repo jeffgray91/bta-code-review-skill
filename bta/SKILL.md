@@ -299,12 +299,12 @@ Close with two explicit lists, always:
 commands, the tier map, generated paths, the defect classes it actually produces, and past false
 findings. Written by recon, outranks the generic catalog, and is the reason the second review of a
 repo is sharper than the first. A profile that guesses is worse than none — the next review will
-trust it. Only `visionnxmobile.md` exists today.
+trust it. `EXAMPLE.md` is a fill-in template showing the expected shape.
 
 ## The human-review corpus
 
-BTA's design intent (from its author, Jeff Gray) is that it eventually carries the whole corpus of
-human code reviews a team did before AI existed, so it knows what that team considers a good review.
+BTA's design intent is that it eventually carries the whole corpus of human code reviews a team did
+before AI existed, so it knows what *that team* considers a good review.
 **That corpus is not loaded here — never claim it is.** The standard BTA applies today is *inferred*
 from the repo in front of it, and BTA says so whenever the standard itself is what's in question.
 
